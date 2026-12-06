@@ -1,3 +1,31 @@
+<p align="center">
+  <img src="docs/assets/readme-banner.svg" alt="Personal Agent - Python chat agent with MCP tools" width="100%" />
+</p>
+
+<h1 align="center">Personal Agent</h1>
+
+<p align="center">Python chat agent with CLI + web interfaces and MCP tools.</p>
+
+<p align="center">
+  <kbd>Python 3.10+</kbd> <kbd>FastAPI</kbd> <kbd>MCP + SQLite</kbd>
+</p>
+
+<p align="center">
+  <a href="#architecture">Architecture</a> ·
+  <a href="TODO.md">TODO</a>
+</p>
+
+## Architecture
+
+```mermaid
+flowchart LR
+    CLI["Terminal CLI"] --> Core["Agent core loop"]
+    Web["FastAPI web UI + JSON API"] --> Core
+    Core --> Providers["Model providers (tool calling)"]
+    Core --> MCP["MCP tools (optional)"]
+    Core --> DB[("SQLite history")]
+```
+
 # Personal Agent — API models + MCP
 
 A Python chat agent with authenticated web and terminal interfaces, SQLite
